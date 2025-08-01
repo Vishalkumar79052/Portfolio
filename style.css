@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    font-family: sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     background:radial-gradient(rgb(228, 77, 77), rgb(212, 111, 190)) ;
+}
+
+.container {
+    width: 600px;
+    height: min-content;
+    background:radial-gradient(rgb(246, 5, 145), rgb(131, 202, 225)) ;
+    border-radius: 20px;
+    padding: 45px;
+}
+
+.search-box {
+    width: 100%;
+    margin: 30px;
+    background-color: rgb(228, 227, 218);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: min-content;
+
+}
+
+.search-box input {
+    width: 80%;
+    font-size: 25px;
+    text-transform: capitalize;
+    color: #ec4a4a;
+    background-color: #edeee6;
+    padding: 15px 10px;
+
+}
+
+.search-box input::placeholder {
+    color: #5009bb;
+}
+
+.search-box button {
+    font-size: 45px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    color: #e87be4;
+    background-color: rgb(64, 125, 125);
+}
+
+.weather-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-block: 20px;
+}
+
+.weather-body img {
+    width: 70%;
+}
+
+.weather-box {
+    align-items: center;
+    margin-block: 20px;
+}
+
+.weather-box .temperature {
+    font-size: 50px;
+    color: rgb(33, 35, 32);
+}
+
+.weather-box .rain {
+    font-size: 25px;
+    font-weight: 800;
+    color: aliceblue
+}
+
+.weather-details {
+    margin-block: 20px;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    display: flex;
+    gap:80px;
+    flex-wrap: wrap;
+}
+
+.humidity {
+    margin-block: 20px;
+    font-size: 50px;
+    gap: 10%;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.5s, transforn 0.5s;
+    box-shadow: 1px 1px 20px rgb(204, 33, 223), 1px 1px 30px rgb(248, 245, 247);
+}
+
+.text #humidity {
+    font-size: 40px;
+    color: rgb(26, 27, 26);
+}
+
+.text p {
+    font-size: 25px;
+    font-weight: 900;
+    color: aliceblue;
+}
+
+.rain-cloud {
+    margin-block: 20px;
+    font-size: 50px;
+    gap: 10%;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.5s, transforn 0.5s;
+    box-shadow: 1px 1px 20px rgb(245, 9, 209), 1px 1px 30px rgb(248, 248, 251);
+}
+
+.text #wind {
+    font-size: 30px;
+    color: rgb(21, 22, 21);
+}
+
+.location-not-found {
+    margin-top: 20px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.location-not-found h1 {
+    font-size: 20px;
+    color: #eef3f4;
+    margin-block-end: 15px;
+    font-weight: 700;
+}
+
+.location-not-found img {
+    width: 60%;
+}
